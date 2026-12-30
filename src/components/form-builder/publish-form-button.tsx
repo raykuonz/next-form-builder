@@ -35,6 +35,7 @@ const PublishFormbutton = ({
 
   const handlePublish = async () => {
     try {
+      // TODO: Ensure the form is saved before publish
       await publishForm(formId);
       toast.success('Form published.');
       router.refresh();
